@@ -1,0 +1,118 @@
+editor: VS
+
+IDE: Pycharm----Google colab
+
+framework: Fastapi
+
+librerias: 
+-Numpy
+-Pandas
+-Naplotlib
+-Seaburn
+
+
+1-MOMENTO: Cursos:-Fundamentos De Python-FastApi-Python para ciencias de datos 
+(estructura de datos)
+(web scopring)
+(arquitectura por capas)
+(que son psn, modelos de lenguaje, los RA)
+
+
+2-MOMENTO: Aplicacion--Funcional
+
+3-MOMENTO: Preguntas sobre la aplicacion y codigo 
+
+¿Que es jira?
+
+Pycharm-- Entornos visuales 
+
+
+estenciones(python,python debugger)
+------------------------------------------------------------------------
+Crear un formulario de usuario, y otro producto
+------------------------------------------------------------------------
+
+codigo:
+
+id = 1 #Esto e sun dato de tipo numerico
+name_customer = "Pepito" #String
+score = 4.5 #Desimal
+isActive = True #Boolean
+print( type (score))
+
+##concatenar
+print("Nombre usuario:", name_customer)
+print(f"Score: {score}")
+
+##Input
+name = input("ingrese su nombre: ")
+print(type(name))
+
+salary_custumer = int(input("Ingrese su salio: "))
+print(type(salary_custumer))
+
+""""
+Esto es un comentario
+Multi linea
+"""
+--------------------------------------------------------------------------------------------------------------
+codigo de la clase 2:
+
+listas = [] = mutables
+tuples = () = inmutables
+dietcionaries = {} = mutables
+set = {} = inmutables
+
+codigo:
+
+
+categoria_A = 4500
+categoria_B = 18900
+categoria_C = 50000
+
+paciente = int(input("indique la categoria del paciente:\n 1: A \n 2: B \n 3: C"))
+
+if paciente == 1:
+    print(f"Cobro paciente = {categoria_A}")
+elif paciente == 2:
+    print(f"cobro pacinete = {categoria_B}")
+elif paciente == 3:
+    print(f"Cobro pacinete = {categoria_C}") 
+
+else:
+    print("Valida la categoria")
+
+codigo 2:
+
+init = int(input("Ingrese 1 para comenzar, 0 para detener: "))
+
+categoria_A = 4500
+categoria_B = 18900
+categoria_C = 50000
+
+while init == 1:
+    paciente = int(input("Indique la categoría del paciente:\n 1: A \n 2: B \n 3: C\n"))  
+
+    if paciente == 1:
+        print(f"Cobro paciente = {categoria_A}")
+    elif paciente == 2:
+        print(f"Cobro paciente = {categoria_B}")
+    elif paciente == 3:
+        print(f"Cobro paciente = {categoria_C}") 
+    else:
+        print("Categoría no válida.")
+
+    # Preguntar si desea continuar
+    init = int(input("Ingrese 1 para continuar, 0 para detener: "))
+
+
+TAREA: pedir los datos d eun pacinete identificacion, nombre apellido, tipo de consulta, valor a pagar y los imprima, dene de tener un menu que diga ingresar el segundo imprimir y el 3 salir, con siclo while, if, elif, else if
+
+
+
+
+
+
+
+
+
